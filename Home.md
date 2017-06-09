@@ -1,1 +1,1 @@
-Welcome to the Python-ProgrammingAssignments wiki!
+Welcome to the Python-Programming InClass Exercises wiki!
