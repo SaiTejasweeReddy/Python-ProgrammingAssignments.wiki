@@ -10,4 +10,8 @@ print('Hello, World!')
 
 Both of these statements give the same output  
 Hello, World!  
-Hello, World!
+Hello, World!  
+
+When it comes to Python 3, Parentheses are a must. Else it would raise a _SyntaxError_  
+
+* _input_ function
